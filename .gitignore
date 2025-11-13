@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+.envrc
+
+# Data
+data/raw/
+data/processed/
+*.tif
+*.tiff
+*.img
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# PyTorch
+*.pth

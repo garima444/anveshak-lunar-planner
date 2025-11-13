@@ -1,0 +1,5 @@
+{
+  "proj4": "+proj=stere +lat_0=-90 +lat_ts=-89 +lon_0=0 +a=1737400 +b=1737400 +units=m +no_defs",
+  "crs": "CUSTOM_POLAR_STEREO_SOUTH",
+  "units": "meters"
+}

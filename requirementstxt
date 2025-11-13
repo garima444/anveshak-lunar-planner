@@ -1,0 +1,16 @@
+rasterio>=1.3.0
+GDAL>=3.6.0
+numpy
+scipy
+matplotlib
+pyproj
+shapely
+geopandas
+spiceypy
+pystac
+rio-cogeo
+pyyaml
+fastapi
+uvicorn
+pytest
+flake8
