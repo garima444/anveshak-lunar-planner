@@ -20,3 +20,20 @@ data/processed/
 
 # PyTorch
 *.pth
+
+
+data/raw/*
+data/processed/*
+
+!data/raw/metadata/
+!data/roi/
+
+*.tif
+*.img
+*.cub
+*.jp2
+*.nc
+*.zip
+
+*.pyc
+.ipynb_checkpoints/

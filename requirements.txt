@@ -14,3 +14,14 @@ fastapi
 uvicorn
 pytest
 flake8
+
+numpy
+pandas
+matplotlib
+rasterio
+geopandas
+gdal
+shapely
+scikit-image
+tqdm
+qtconsole
